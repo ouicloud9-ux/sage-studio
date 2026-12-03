@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Sage Studio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo">sage<span>.</span>studio</a>
+      <button class="menu-btn" aria-label="메뉴">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-head"><h1>Contact</h1><p>작업 문의나 안부 인사, 언제든 환영해요</p></div>
+    <div class="contact">
+      <div class="contact-info">
+        <h2>Let's talk 🌿</h2>
+        <p>프로젝트 의뢰나 협업 제안을 보내 주세요.</p>
+        <ul>
+          <li>✉ hello@example.com</li>
+          <li>📷 @sage.studio</li>
+          <li>🕘 평일 10:00 – 18:00</li>
+        </ul>
+      </div>
+      <form id="contact-form">
+        <label for="name">이름</label>
+        <input id="name" type="text" required>
+        <label for="email">이메일</label>
+        <input id="email" type="email" required>
+        <label for="msg">메시지</label>
+        <textarea id="msg" required></textarea>
+        <button class="btn" type="submit">보내기</button>
+        <p class="form-msg"></p>
+      </form>
+    </div>
+  </main>
+
+  <footer><div class="container">© 2026 sage.studio · All rights reserved</div></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

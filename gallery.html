@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery | Sage Studio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo">sage<span>.</span>studio</a>
+      <button class="menu-btn" aria-label="메뉴">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-head">
+      <h1>Gallery</h1>
+      <p>그동안 작업한 그림들을 모았어요</p>
+    </div>
+
+    <div class="filters">
+      <button class="filter active" data-filter="all">전체</button>
+      <button class="filter" data-filter="object">오브젝트</button>
+      <button class="filter" data-filter="animal">동물</button>
+      <button class="filter" data-filter="scene">풍경·공간</button>
+    </div>
+
+    <div class="gallery">
+      <figure class="work" data-cat="object"><img src="images/gallery-1.png" alt="티팟"><figcaption>Tea Time</figcaption></figure>
+      <figure class="work" data-cat="animal"><img src="images/gallery-2.png" alt="여우"><figcaption>Little Fox</figcaption></figure>
+      <figure class="work" data-cat="scene"><img src="images/gallery-3.png" alt="작은 집"><figcaption>Small House</figcaption></figure>
+      <figure class="work" data-cat="object"><img src="images/gallery-4.png" alt="꽃병"><figcaption>Green Bouquet</figcaption></figure>
+      <figure class="work" data-cat="animal"><img src="images/gallery-5.png" alt="고양이"><figcaption>Sleepy Cat</figcaption></figure>
+      <figure class="work" data-cat="scene"><img src="images/gallery-6.png" alt="작업 책상"><figcaption>Desk Day</figcaption></figure>
+    </div>
+  </main>
+
+  <div class="lightbox"><img alt=""><p></p></div>
+  <footer><div class="container">© 2026 sage.studio · All rights reserved</div></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
